@@ -9,7 +9,7 @@
 | -- | -- |
 | 180113097 | Daniel Coimbra dos Santos |
 
-[Apresentação em vídeo](LINK_DO_VIDEO)
+[Apresentação em vídeo](https://youtu.be/Ed4BGbAmFbg)
 
 ## Sobre
 
@@ -165,19 +165,6 @@ Ou seja: `horse` → `rorse` (substituir h por r) → `rose` (remover r) → `ro
 - **Espaço**: O(n × m). Seria possível reduzir para O(min(n, m)) guardando só duas linhas, mas mantemos a matriz inteira porque ela é necessária para **reconstruir** as operações, que é a parte mais didática da demonstração.
 
 ---
-
-## Screenshots
-
-> Substitua pelos caminhos das imagens salvas no repositório.
-
-![Menu principal](path/to/menu.png)
-*Menu principal do projeto.*
-
-![Coin Change](path/to/coin_change.png)
-*Vetor DP do Coin Change sendo preenchido, com a célula atual destacada.*
-
-![Edit Distance](path/to/edit_distance.png)
-*Matriz do Edit Distance com o caminho ótimo e a transformação passo a passo.*
 
 ## Instalação
 
