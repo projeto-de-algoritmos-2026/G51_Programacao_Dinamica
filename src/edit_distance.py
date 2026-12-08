@@ -128,7 +128,7 @@ def apply_operations(word1, ops):
 
 
 def naive_call_count(word1, word2):
-    """Número exato de chamadas da recursão sem memoização.
+    """Número exato de chamadas da recursão sem memorização.
 
     calls(i, j) = 1                                   se i == 0 ou j == 0
                 = 1 + calls(i-1, j-1)                 se os caracteres são iguais
@@ -260,7 +260,7 @@ def demonstrate(word1, word2):
     # 5. Comparação ------------------------------------------------------
     printer.section("5. Por que Programação Dinâmica?")
     calls = naive_call_count(word1, word2)
-    printer.info(f"  Recursão sem memoização: {calls:,} chamadas".replace(",", "."))
+    printer.info(f"  Recursão sem memorização: {calls:,} chamadas".replace(",", "."))
     printer.info(f"  Programação Dinâmica:    {(n + 1) * (m + 1)} células, "
                  "cada uma calculada uma única vez")
     printer.info()

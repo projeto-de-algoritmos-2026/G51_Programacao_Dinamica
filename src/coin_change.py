@@ -122,7 +122,7 @@ def greedy(coins, amount):
 
 
 def naive_call_count(coins, amount):
-    """Número exato de chamadas que a recursão sem memoização faria.
+    """Número exato de chamadas que a recursão sem memorização faria.
 
     A recursão ingênua f(v) chama f(v - c) para cada moeda c <= v, então:
         calls(0) = 1
@@ -255,7 +255,7 @@ def demonstrate(coins, amount):
     printer.section("5. Por que Programação Dinâmica?")
     calls = naive_call_count(ordered, amount)
     subproblems = amount + 1
-    printer.info(f"  Recursão sem memoização: {calls:,} chamadas".replace(",", "."))
+    printer.info(f"  Recursão sem memorização: {calls:,} chamadas".replace(",", "."))
     printer.info(f"  Programação Dinâmica:    {subproblems} subproblemas, "
                  f"{amount * len(ordered)} transições")
     printer.info()
