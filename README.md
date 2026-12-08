@@ -8,7 +8,6 @@
 | Matrícula | Aluno |
 | -- | -- |
 | 180113097 | Daniel Coimbra dos Santos |
-| 180066161 | Luis Henrique Luz Costa |
 
 [Apresentação em vídeo](LINK_DO_VIDEO)
 
